@@ -1,0 +1,6 @@
+@Resimple.Altas.Api_HostAddress = http://localhost:5105
+
+GET {{Resimple.Altas.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
